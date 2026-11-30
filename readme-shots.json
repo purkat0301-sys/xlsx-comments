@@ -1,0 +1,18 @@
+{
+  "shots": [
+    {
+      "output": "docs/comments.svg",
+      "command": ["xlsx-comments", "examples/comments.xlsx"],
+      "expect_exit": 1,
+      "cols": 110,
+      "title": "xlsx-comments examples/comments.xlsx"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": ["xlsx-comments", "examples/clean.xlsx"],
+      "expect_exit": 0,
+      "cols": 80,
+      "title": "xlsx-comments examples/clean.xlsx"
+    }
+  ]
+}
